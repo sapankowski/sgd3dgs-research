@@ -1,0 +1,50 @@
+schema_version: 1
+experiment_id: week03-cleanup-evaluation-ramen
+title: Decide whether spatial cleanup helps difficult bowl selections
+owner: person-5
+reviewer: person-4
+status: completed
+time_budget_hours: 6
+decision: >-
+  Keep cleanup default-off and report-only. Reject automatic application because
+  true bowl pixels are lost and boundary IoU falls in all three views at threshold 128.
+hypothesis: >-
+  Removing distant small islands improves selection at difficult bowl boundaries
+  without losing correctly selected visible bowl pixels.
+scene:
+  id: lerf-mask-ramen
+  manifest: experiments/2026/week01-reference-scene-ramen/scene.json
+  source_sha256: d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a
+method:
+  name: Week 2 conservative spatial cleanup of Gaussian Grouping labels
+  repository: https://github.com/sapankowski/sgd3dgs-research
+  commit: e295698b26f79c420788bb03ee0338ee37334f86
+  code_license: MIT
+  weights: null
+  weights_license: null
+environment:
+  operating_system: Ubuntu 24.04 on WSL2
+  gpu: CPU-only evaluation of existing RTX 5060 Laptop GPU renders
+  container_or_lock: scripts/spatial_cleanup/requirements.txt; Python 3.12.3
+command: >-
+  python scripts/spatial_cleanup/evaluate_cases.py
+  --cases experiments/2026/week03-cleanup-evaluation-ramen/cases.json
+  --before "$WEEK1" --preview "$WEEK2" --annotations "$ANNOTATIONS"
+  --output "$OUTPUT"
+metrics:
+  planned:
+    - Fixed difficult probes and interior controls before and after cleanup
+    - Whole-view and three-pixel boundary-band IoU, precision and recall
+    - Lost true pixels and removed false pixels
+    - Sensitivity to rendered-mask thresholds 96, 128 and 160
+    - CPU evaluation and visualization runtime
+artifacts:
+  output_directory: artifacts/
+stopping_condition: >-
+  Stop after the fixed 14 probes, three-view boundary measurements and six
+  explanatory change crops. Do not tune cleanup parameters on these views.
+notes:
+  - Source identity is inherited from the accepted Week 1/2 records.
+  - Person 4 is the proposed reviewer; no approval is claimed.
+  - Supplemental Person 5 cases; the Person 3 suite is not available in the repositories.
+  - Image-space membership is measured, not browser picking or click latency.
