@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "scene_id": "lerf-mask-ramen",
+  "target_object_id": 1,
+  "coordinate_system": "pixel_xy_top_left",
+  "case_source": "Person 5 supplemental diagnostic probes selected from source images and LERF annotations; not the pending Person 3 Week 3 suite, not held-out evaluation or browser ID-buffer clicks.",
+  "views": {
+    "test_0": {
+      "size": [
+        989,
+        731
+      ],
+      "scene": "scene.0000.webp",
+      "before": "mask.0000.webp",
+      "preview": "preview.0000.webp",
+      "annotation": "0/yellow bowl.png"
+    },
+    "test_1": {
+      "size": [
+        989,
+        731
+      ],
+      "scene": "scene.0001.webp",
+      "before": "mask.0001.webp",
+      "preview": "preview.0001.webp",
+      "annotation": "1/yellow bowl.png"
+    },
+    "test_2": {
+      "size": [
+        989,
+        731
+      ],
+      "scene": "scene.0002.webp",
+      "before": "mask.0002.webp",
+      "preview": "preview.0002.webp",
+      "annotation": "2/yellow bowl.png"
+    }
+  },
+  "cases": [
+    {
+      "id": "probe-01",
+      "view": "test_0",
+      "pixel": [
+        510,
+        88
+      ],
+      "expected_object_id": 1,
+      "category": "outer_boundary",
+      "reason": "Top rim, just inside the bowl silhouette."
+    },
+    {
+      "id": "probe-02",
+      "view": "test_0",
+      "pixel": [
+        510,
+        78
+      ],
+      "expected_object_id": 0,
+      "category": "outer_boundary",
+      "reason": "Table immediately outside the top rim."
+    },
+    {
+      "id": "probe-03",
+      "view": "test_0",
+      "pixel": [
+        260,
+        467
+      ],
+      "expected_object_id": 0,
+      "category": "occlusion_boundary",
+      "reason": "Seaweed tip against the left bowl surface."
+    },
+    {
+      "id": "probe-04",
+      "view": "test_0",
+      "pixel": [
+        285,
+        500
+      ],
+      "expected_object_id": 1,
+      "category": "occlusion_boundary",
+      "reason": "Visible bowl immediately below the seaweed tip."
+    },
+    {
+      "id": "probe-05",
+      "view": "test_1",
+      "pixel": [
+        155,
+        380
+      ],
+      "expected_object_id": 1,
+      "category": "occlusion_boundary",
+      "reason": "Thin visible rim beside the seaweed occluder."
+    },
+    {
+      "id": "probe-06",
+      "view": "test_1",
+      "pixel": [
+        180,
+        380
+      ],
+      "expected_object_id": 0,
+      "category": "occlusion_boundary",
+      "reason": "Seaweed next to the thin visible rim."
+    },
+    {
+      "id": "probe-07",
+      "view": "test_1",
+      "pixel": [
+        873,
+        440
+      ],
+      "expected_object_id": 1,
+      "category": "outer_boundary",
+      "reason": "Right rim near the exterior silhouette."
+    },
+    {
+      "id": "probe-08",
+      "view": "test_1",
+      "pixel": [
+        891,
+        440
+      ],
+      "expected_object_id": 0,
+      "category": "outer_boundary",
+      "reason": "Table just outside the right rim."
+    },
+    {
+      "id": "probe-09",
+      "view": "test_2",
+      "pixel": [
+        525,
+        174
+      ],
+      "expected_object_id": 1,
+      "category": "occlusion_boundary",
+      "reason": "Narrow bowl surface at the rear seaweed edge."
+    },
+    {
+      "id": "probe-10",
+      "view": "test_2",
+      "pixel": [
+        520,
+        158
+      ],
+      "expected_object_id": 0,
+      "category": "occlusion_boundary",
+      "reason": "Seaweed/background immediately above the rear rim."
+    },
+    {
+      "id": "probe-11",
+      "view": "test_2",
+      "pixel": [
+        535,
+        555
+      ],
+      "expected_object_id": 1,
+      "category": "outer_boundary",
+      "reason": "Front lower rim above the dark support."
+    },
+    {
+      "id": "probe-12",
+      "view": "test_2",
+      "pixel": [
+        535,
+        578
+      ],
+      "expected_object_id": 0,
+      "category": "outer_boundary",
+      "reason": "Dark support immediately below the bowl."
+    },
+    {
+      "id": "probe-13",
+      "view": "test_0",
+      "pixel": [
+        756,
+        400
+      ],
+      "expected_object_id": 1,
+      "category": "interior_control",
+      "reason": "Broad unoccluded bowl surface."
+    },
+    {
+      "id": "probe-14",
+      "view": "test_0",
+      "pixel": [
+        593,
+        315
+      ],
+      "expected_object_id": 0,
+      "category": "interior_control",
+      "reason": "Food interior excluded from the visible-bowl annotation."
+    }
+  ]
+}
