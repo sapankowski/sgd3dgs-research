@@ -108,8 +108,10 @@ establish safe object cleanup.
 
 ## Visual evidence
 
-The PR attachments provide the fixed-case sheet and a separate change-audit
-sheet. Full-resolution annotated views and per-case strips are generated locally
+The [PR attachments](https://github.com/sapankowski/sgd3dgs-research/pull/11#issuecomment-7481806104)
+provide the [fixed-case sheet](https://github.com/user-attachments/assets/e5c8a734-6ee5-49d7-bdba-cbe9d1bf71bb)
+and a separate [change-audit sheet](https://github.com/user-attachments/assets/b248e47a-37f9-4fba-b87b-b3243e3ce779).
+Full-resolution annotated views and per-case strips are generated locally
 under `artifacts/`; images and arrays are excluded from Git.
 
 Each row shows **scene / original selection / proposed selection / removed
