@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "scene_id": "lerf-mask-ramen",
+  "source_ply_sha256": "d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a",
+  "target_object_id": 1,
+  "coordinate_system": "pixel_xy_top_left",
+  "image_size": [
+    989,
+    731
+  ],
+  "reference_archive_sha256": "0f1914280216c111eb924d5f6a8caf6a13122e3a64a5a7b3ffb8615926966b1a",
+  "reference_archive_url": "https://huggingface.co/mqye/Gaussian-Grouping/resolve/34cbf65561144792d7a1861b38274bd7be18c8bc/data/lerf_mask/ramen.zip",
+  "cases": [
+    {
+      "id": "click-01",
+      "pair": 1,
+      "view": "test_0",
+      "category": "outer_boundary",
+      "pixel": [
+        580,
+        699
+      ],
+      "expected_object_id": 1,
+      "polarity": "positive",
+      "reason": "Visible lower yellow lip"
+    },
+    {
+      "id": "click-02",
+      "pair": 1,
+      "view": "test_0",
+      "category": "outer_boundary",
+      "pixel": [
+        580,
+        707
+      ],
+      "expected_object_id": 0,
+      "polarity": "negative",
+      "reason": "Wood immediately below the lip"
+    },
+    {
+      "id": "click-03",
+      "pair": 2,
+      "view": "test_0",
+      "category": "food_occlusion",
+      "pixel": [
+        690,
+        520
+      ],
+      "expected_object_id": 1,
+      "polarity": "positive",
+      "reason": "Yellow interior beside the noodles"
+    },
+    {
+      "id": "click-04",
+      "pair": 2,
+      "view": "test_0",
+      "category": "food_occlusion",
+      "pixel": [
+        680,
+        520
+      ],
+      "expected_object_id": 0,
+      "polarity": "negative",
+      "reason": "Noodle edge over the interior"
+    },
+    {
+      "id": "click-05",
+      "pair": 3,
+      "view": "test_1",
+      "category": "food_occlusion",
+      "pixel": [
+        173,
+        440
+      ],
+      "expected_object_id": 1,
+      "polarity": "positive",
+      "reason": "Narrow visible yellow strip beside the seaweed"
+    },
+    {
+      "id": "click-06",
+      "pair": 3,
+      "view": "test_1",
+      "category": "food_occlusion",
+      "pixel": [
+        183,
+        440
+      ],
+      "expected_object_id": 0,
+      "polarity": "negative",
+      "reason": "Seaweed beside that strip"
+    },
+    {
+      "id": "click-07",
+      "pair": 4,
+      "view": "test_2",
+      "category": "outer_boundary",
+      "pixel": [
+        590,
+        184
+      ],
+      "expected_object_id": 1,
+      "polarity": "positive",
+      "reason": "Far yellow rim against the dark cup"
+    },
+    {
+      "id": "click-08",
+      "pair": 4,
+      "view": "test_2",
+      "category": "outer_boundary",
+      "pixel": [
+        590,
+        174
+      ],
+      "expected_object_id": 0,
+      "polarity": "negative",
+      "reason": "Dark cup above the rim"
+    },
+    {
+      "id": "click-09",
+      "pair": 5,
+      "view": "test_2",
+      "category": "outer_boundary",
+      "pixel": [
+        620,
+        564
+      ],
+      "expected_object_id": 1,
+      "polarity": "positive",
+      "reason": "Near yellow lip over the dark surface"
+    },
+    {
+      "id": "click-10",
+      "pair": 5,
+      "view": "test_2",
+      "category": "outer_boundary",
+      "pixel": [
+        620,
+        573
+      ],
+      "expected_object_id": 0,
+      "polarity": "negative",
+      "reason": "Dark non-bowl surface below the lip"
+    }
+  ]
+}
