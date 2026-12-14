@@ -1,0 +1,44 @@
+{
+  "status": "validated",
+  "configuration": {
+    "scene_id": "lerf-mask-ramen",
+    "checkpoint_revision": "34cbf65561144792d7a1861b38274bd7be18c8bc",
+    "checkpoint_url": "https://huggingface.co/mqye/Gaussian-Grouping/resolve/34cbf65561144792d7a1861b38274bd7be18c8bc/checkpoint/lerf_mask/ramen.zip",
+    "checkpoint_archive_sha256": "6b9fbc8e71e5af91e721a8436940f6349d0dd33244d1c3115d6d949b401d66ef",
+    "checkpoint_members": {
+      "point_cloud.ply": "d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a",
+      "classifier.pth": "523b9238cc45f443ec1d4c610aa2e759e402e0d7b71251d52e1c6cc88faedbbd"
+    },
+    "method_reference_commit": "0ab60afed3385b717c985af1d30a20f7b0884c89",
+    "exporter_commit": "421ddec6690047f22e6eb7527bfbe39eccfb7cb9",
+    "exporter_text_sha256": "9b2ec9df601cb7792768d1176de0a4f33d14fe61792e37d42d2b224269b6d196",
+    "adapter_commit": "6e2eedf417ba2056bdeb19a0f3c1aeeee4c874ce",
+    "adapter_text_sha256": "5c05dab82dd16b7e70933c26703661297b73e6eb3e8aeb10b85c0c489e1b0baa",
+    "native_class": 108,
+    "threshold": 0.3,
+    "chunk_size": 65536,
+    "cpu_threads": 4,
+    "object_id": 1,
+    "object_name": "yellow bowl",
+    "gaussian_count": 1266122,
+    "selected_count": 63202
+  },
+  "manifest_template_sha256": "2ebc21c141a415f8504cefa94500f89d7f9a0d8406baac3ffbc05da0674450cb",
+  "source_ply_sha256": "d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a",
+  "mask_sha256": "0b64782164eb2274d4393ae20564e3ab868a35d38ab4ca4710b026cabb166ff4",
+  "object_id_sha256": "88d56564af006e256fa808be135fa1a631522207ef78a55ef8368dcac212eb0e",
+  "selected_count": 63202,
+  "export_environment": {
+    "python": "3.12.16",
+    "torch": "2.6.0+cpu",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "pipeline_python": "3.12.16",
+  "seconds": {
+    "export_process": 6.035563799999977,
+    "conversion": 1.4298648999999841,
+    "app_validation": 1.8845911999999885,
+    "end_to_end": 11.649337099999968
+  }
+}

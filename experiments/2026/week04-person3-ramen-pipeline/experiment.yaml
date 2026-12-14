@@ -1,0 +1,37 @@
+schema_version: 1
+experiment_id: week04-person3-ramen-pipeline
+title: Offline Gaussian Grouping bowl package from a pinned checkpoint
+owner: person-3
+reviewer: person-6
+status: completed
+time_budget_hours: 6
+decision: Verify the provisional Gaussian Grouping baseline can be used as an offline, single-command pipeline.
+hypothesis: One invocation from the pinned checkpoint reproduces the previously verified raw mask and canonical label checksums and passes the app file validator.
+scene:
+  id: lerf-mask-ramen
+  manifest: experiments/2026/week01-reference-scene-ramen/scene.json
+  source_sha256: d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a
+method:
+  name: Gaussian Grouping native CPU exporter and canonical converter
+  repository: https://github.com/lkeab/gaussian-grouping
+  commit: 0ab60afed3385b717c985af1d30a20f7b0884c89
+  code_license: Apache-2.0 at upstream root; project pipeline is MIT.
+  weights: https://huggingface.co/mqye/Gaussian-Grouping/blob/34cbf65561144792d7a1861b38274bd7be18c8bc/checkpoint/lerf_mask/ramen.zip
+  weights_license: Apache-2.0 declared by the checkpoint host; see data card.
+environment:
+  operating_system: Windows 11 x64
+  gpu: CPU-only export; shared worker unverified
+  container_or_lock: environments/gaussian-grouping-cpu/requirements.txt plus research and app uv locks
+command: >-
+  python scripts/gaussian_grouping/run_ramen_pipeline.py --archive path/to/ramen.zip
+  --export-python path/to/export-python --app-python path/to/app-python
+  --output artifacts/ramen-week04
+metrics:
+  planned:
+    - Raw and canonical mask SHA-256 and selected Gaussian count
+    - App file-validation outcome and stage runtimes
+artifacts:
+  output_directory: artifacts/ramen-week04/
+stopping_condition: Stop after producing the exact expected labels and passing app file validation, or record the first reproducible failure.
+notes:
+  - This experiment records the completed local Windows run. Shared-worker validation and environment promotion remain pending.

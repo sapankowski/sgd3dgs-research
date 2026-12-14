@@ -1,0 +1,1 @@
+Valid scene=lerf-mask-ramen gaussians=1,266,122 objects=1
