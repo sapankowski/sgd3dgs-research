@@ -1,0 +1,26 @@
+{
+  "scene": "lerf-mask-ramen",
+  "target": "yellow bowl, excluding food",
+  "checkpoint_revision": "34cbf65561144792d7a1861b38274bd7be18c8bc",
+  "archive": {
+    "url": "https://huggingface.co/mqye/Gaussian-Grouping/resolve/34cbf65561144792d7a1861b38274bd7be18c8bc/checkpoint/lerf_mask/ramen.zip",
+    "bytes": 336125370,
+    "sha256": "6b9fbc8e71e5af91e721a8436940f6349d0dd33244d1c3115d6d949b401d66ef"
+  },
+  "files": {
+    "point_cloud.ply": {
+      "member": "ramen/point_cloud/iteration_30000/point_cloud.ply",
+      "sha256": "d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a"
+    },
+    "classifier.pth": {
+      "member": "ramen/point_cloud/iteration_30000/classifier.pth",
+      "sha256": "523b9238cc45f443ec1d4c610aa2e759e402e0d7b71251d52e1c6cc88faedbbd"
+    }
+  },
+  "gaussian_count": 1266122,
+  "selected_class": 108,
+  "probability_threshold": 0.3,
+  "chunk_size": 65536,
+  "cpu_threads": 4,
+  "week01_selected_count": 63202
+}

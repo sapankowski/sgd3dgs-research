@@ -1,0 +1,44 @@
+{
+  "scene": "lerf-mask-ramen",
+  "target": "yellow bowl, excluding food",
+  "archive_sha256": "6b9fbc8e71e5af91e721a8436940f6349d0dd33244d1c3115d6d949b401d66ef",
+  "input_sha256": {
+    "point_cloud.ply": "d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a",
+    "classifier.pth": "523b9238cc45f443ec1d4c610aa2e759e402e0d7b71251d52e1c6cc88faedbbd"
+  },
+  "exporter_sha256": "9b2ec9df601cb7792768d1176de0a4f33d14fe61792e37d42d2b224269b6d196",
+  "gaussian_count": 1266122,
+  "selected_count": 63202,
+  "selected_fraction": 0.04991778043506076,
+  "mask_dtype": "bool",
+  "native_class": 108,
+  "probability_threshold": 0.3,
+  "chunk_size": 65536,
+  "cpu_threads": 4,
+  "export_seconds": 0.750240599969402,
+  "process_seconds": 2.653977499983739,
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.6.0+cpu",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "outputs": {
+    "mask.npy": {
+      "bytes": 1266250,
+      "sha256": "0b64782164eb2274d4393ae20564e3ab868a35d38ab4ca4710b026cabb166ff4"
+    },
+    "native_id.npy": {
+      "bytes": 10129104,
+      "sha256": "d72fbb85e9f9b5704c06e23eb82d244acd4c57910fde6ed9f90b0d7058e9abdf"
+    },
+    "confidence.npy": {
+      "bytes": 5064616,
+      "sha256": "668ec12f926129d7ece1f23037f0794ce4bb94fe8a7795716d146deb9e0db95e"
+    },
+    "report.json": {
+      "bytes": 3733,
+      "sha256": "244218e5ab48bfa73f8161abf36b66ea15c3c50661053faa03225307dbb5a855"
+    }
+  }
+}
