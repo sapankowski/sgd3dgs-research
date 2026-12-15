@@ -1,0 +1,38 @@
+schema_version: 1
+experiment_id: week03-person3-ramen-clicks
+title: Difficult ramen click references and correction semantics
+owner: person-3
+reviewer: person-6
+status: completed
+time_budget_hours: 6
+decision: Use verified visible-surface reference clicks for later picker and correction evaluation.
+hypothesis: >-
+  Ten difficult clicks can have a unanimous 5-by-5 reference window while
+  still including the opposite class within a 17-by-17 window.
+scene:
+  id: lerf-mask-ramen
+  manifest: experiments/2026/week01-reference-scene-ramen/scene.json
+  source_sha256: d2fee173a0ec2e98e72fa45483f816ccbec86ab66825d00dc8213220a2a5866a
+method:
+  name: Visual inspection and LERF-Mask annotation verification
+  repository: https://huggingface.co/mqye/Gaussian-Grouping
+  commit: 34cbf65561144792d7a1861b38274bd7be18c8bc
+  code_license: Project verifier is MIT; see the data card for source asset handling.
+  weights: null
+  weights_license: null
+environment:
+  operating_system: Windows 11 x64
+  gpu: CPU-only image verification
+  container_or_lock: Python 3.11 and Pillow
+command: >-
+  python experiments/2026/week03-person3-ramen-clicks/verify_cases.py path/to/ramen-data.zip
+metrics:
+  planned:
+    - Number of verified reference pixels
+    - Annotation agreement in 5-by-5 and 17-by-17 windows
+artifacts:
+  output_directory: experiments/2026/week03-person3-ramen-clicks/
+stopping_condition: Stop after visually checking ten points and validating all five opposite-label pairs.
+notes:
+  - This is a reference annotation check. Browser picking and correction behavior remain unmeasured.
+  - The method revision identifies the published input data archive, not a model used for inference.
