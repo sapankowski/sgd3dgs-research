@@ -1,11 +1,11 @@
 schema_version: 1
 experiment_id: person3-week1-saga
-title: Windows SAGA reproduction on Tanks and Temples truck
+title: Historical Windows SAGA fallback on Tanks and Temples truck
 owner: person-3
 reviewer: person-4
 status: completed
 time_budget_hours: 6
-decision: Assess whether the pinned SAGA baseline can produce a point-order-aligned object mask on the contributor's Windows GPU.
+decision: Record historical evidence that the pinned SAGA workflow produced an object mask on the contributor's Windows GPU; do not adopt it as the shared-scene baseline.
 hypothesis: Multi-click SAGA will retain the truck cab, wheels and cargo bed across three held-out views with limited visible pavement leakage.
 scene:
   id: tandt-truck-windows-7000
@@ -34,6 +34,8 @@ artifacts:
   output_directory: results/
 stopping_condition: Stop after exporting a reviewed nonempty binary mask with three held-out renders, or document a reproducible failure within the weekly budget.
 notes:
-  - The public truck scene is a provisional fallback because no shared scene was supplied.
+  - Historical fallback only; the project later selected lerf-mask-ramen and the yellow bowl as its shared reference.
+  - This truck result is not directly comparable to the ramen Gaussian Grouping result and is not an app-ready canonical package.
+  - The public truck scene was used because no shared scene had been supplied during Week 1.
   - Windows CUDA 12.8, SAM ViT-B, quarter resolution and reduced iteration counts differ from upstream defaults.
   - Visual review found residual background and missing or blurred regions at object boundaries.

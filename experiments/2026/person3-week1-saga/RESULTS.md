@@ -1,5 +1,11 @@
 # Person 3, week 1 — SAGA on the truck scene
 
+> **Status in December 2026: historical fallback evidence.** This result shows
+> that the pinned SAGA workflow ran successfully on one contributor's truck
+> scene. It does not evaluate SAGA on the team's ramen scene and must not be
+> presented as the supported baseline or compared numerically with the ramen
+> Gaussian Grouping result.
+
 The experiment tests whether the pinned SAGA v2 baseline can produce a
 point-order-aligned truck mask on a Windows laptop. The provisional scene is
 the Tanks and Temples `truck` example. The target is the truck, including
@@ -10,8 +16,9 @@ its cab, wheels and cargo bed. The ground, buildings and trees are background.
 The selected mask contains **74,617 of 693,896 Gaussians (10.75%)**.
 The three held-out renders show the cab, wheels and cargo bed. A few background
 fragments remain near the truck, and parts of the bumper and cargo-bed edges
-are incomplete or blurred. This is a working baseline for comparison and
-handoff. No reference 3D labels were available to measure segmentation IoU.
+are incomplete or blurred. This was a useful Week 1 feasibility result, not the
+current project baseline. No reference 3D labels were available to measure
+segmentation IoU.
 
 ![Three held-out views, full scene above and selected truck below](results/comparison.png)
 
@@ -114,5 +121,7 @@ recreated NumPy files match the export hashes. The label values are
 ```
 
 The repository contains the packed mask, report, scripts and renders. The
-matching large checkpoints are in the local delivery archive and can be
-placed on team storage for review.
+matching large checkpoints were kept in the contributor's local delivery
+archive and were not published as a canonical team package. Until the exact
+source and feature PLYs are recovered and rechecked, treat the committed mask
+as historical evidence rather than a current integration input.
