@@ -1,0 +1,1268 @@
+{
+  "scene_id": "lerf-mask-ramen",
+  "case_source": "Person 5 supplemental diagnostic probes selected from source images and LERF annotations; not the pending Person 3 Week 3 suite, not held-out evaluation or browser ID-buffer clicks.",
+  "measurement": "Rendered selection membership; no browser Gaussian-ID picking.",
+  "annotation_threshold": 128,
+  "patch_radius_pixels": 12,
+  "boundary_band_iterations": 3,
+  "threshold": 128,
+  "summary": {
+    "improvement": 1,
+    "regression": 0,
+    "unchanged_correct": 12,
+    "unchanged_incorrect": 1,
+    "before_correct": 12,
+    "preview_correct": 13
+  },
+  "views": {
+    "test_0": {
+      "whole_view": {
+        "before": {
+          "true_positive": 108304,
+          "false_positive": 5446,
+          "false_negative": 1370,
+          "iou": 0.9407922168172342,
+          "precision": 0.952123076923077,
+          "recall": 0.9875084340864745
+        },
+        "preview": {
+          "true_positive": 107975,
+          "false_positive": 5079,
+          "false_negative": 1699,
+          "iou": 0.9409340060826297,
+          "precision": 0.9550745661365365,
+          "recall": 0.9845086346809636
+        },
+        "lost_true_pixels": 329,
+        "removed_false_pixels": 367,
+        "gained_pixels": 0
+      },
+      "boundary_band": {
+        "before": {
+          "true_positive": 7068,
+          "false_positive": 3656,
+          "false_negative": 974,
+          "iou": 0.6042058471533596,
+          "precision": 0.6590824319283849,
+          "recall": 0.878885849291221
+        },
+        "preview": {
+          "true_positive": 6944,
+          "false_positive": 3474,
+          "false_negative": 1098,
+          "iou": 0.6029871483153872,
+          "precision": 0.6665386830485698,
+          "recall": 0.8634667993036558
+        },
+        "lost_true_pixels": 124,
+        "removed_false_pixels": 182,
+        "gained_pixels": 0
+      }
+    },
+    "test_1": {
+      "whole_view": {
+        "before": {
+          "true_positive": 155241,
+          "false_positive": 8190,
+          "false_negative": 1147,
+          "iou": 0.9432670223237614,
+          "precision": 0.9498871083209428,
+          "recall": 0.9926656776734788
+        },
+        "preview": {
+          "true_positive": 154664,
+          "false_positive": 7700,
+          "false_negative": 1724,
+          "iou": 0.9425674028570036,
+          "precision": 0.952575694119386,
+          "recall": 0.9889761362764407
+        },
+        "lost_true_pixels": 577,
+        "removed_false_pixels": 490,
+        "gained_pixels": 0
+      },
+      "boundary_band": {
+        "before": {
+          "true_positive": 9146,
+          "false_positive": 5173,
+          "false_negative": 944,
+          "iou": 0.5992268885540195,
+          "precision": 0.6387317550108248,
+          "recall": 0.9064420218037661
+        },
+        "preview": {
+          "true_positive": 8911,
+          "false_positive": 4866,
+          "false_negative": 1179,
+          "iou": 0.5958143888740305,
+          "precision": 0.6468026420846338,
+          "recall": 0.8831516352824579
+        },
+        "lost_true_pixels": 235,
+        "removed_false_pixels": 307,
+        "gained_pixels": 0
+      }
+    },
+    "test_2": {
+      "whole_view": {
+        "before": {
+          "true_positive": 63877,
+          "false_positive": 4035,
+          "false_negative": 1425,
+          "iou": 0.9212541644432266,
+          "precision": 0.9405848745435269,
+          "recall": 0.9781783100058191
+        },
+        "preview": {
+          "true_positive": 63175,
+          "false_positive": 3033,
+          "false_negative": 2127,
+          "iou": 0.9244896465939855,
+          "precision": 0.9541898260028999,
+          "recall": 0.9674282564086858
+        },
+        "lost_true_pixels": 702,
+        "removed_false_pixels": 1002,
+        "gained_pixels": 0
+      },
+      "boundary_band": {
+        "before": {
+          "true_positive": 5654,
+          "false_positive": 2246,
+          "false_negative": 994,
+          "iou": 0.6357094670564426,
+          "precision": 0.7156962025316456,
+          "recall": 0.8504813477737665
+        },
+        "preview": {
+          "true_positive": 5420,
+          "false_positive": 2104,
+          "false_negative": 1228,
+          "iou": 0.6192870201096892,
+          "precision": 0.7203615098351941,
+          "recall": 0.8152827918170878
+        },
+        "lost_true_pixels": 234,
+        "removed_false_pixels": 142,
+        "gained_pixels": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "probe-01",
+      "view": "test_0",
+      "pixel": [
+        510,
+        88
+      ],
+      "expected_object_id": 1,
+      "category": "outer_boundary",
+      "reason": "Top rim, just inside the bowl silhouette.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        498,
+        76,
+        523,
+        101
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 378,
+          "false_positive": 53,
+          "false_negative": 0,
+          "iou": 0.877030162412993,
+          "precision": 0.877030162412993,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 378,
+          "false_positive": 53,
+          "false_negative": 0,
+          "iou": 0.877030162412993,
+          "precision": 0.877030162412993,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-02",
+      "view": "test_0",
+      "pixel": [
+        510,
+        78
+      ],
+      "expected_object_id": 0,
+      "category": "outer_boundary",
+      "reason": "Table immediately outside the top rim.",
+      "before_selected": false,
+      "preview_selected": false,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        498,
+        66,
+        523,
+        91
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 128,
+          "false_positive": 53,
+          "false_negative": 0,
+          "iou": 0.7071823204419889,
+          "precision": 0.7071823204419889,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 128,
+          "false_positive": 53,
+          "false_negative": 0,
+          "iou": 0.7071823204419889,
+          "precision": 0.7071823204419889,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-03",
+      "view": "test_0",
+      "pixel": [
+        260,
+        467
+      ],
+      "expected_object_id": 0,
+      "category": "occlusion_boundary",
+      "reason": "Seaweed tip against the left bowl surface.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_incorrect",
+      "patch_box_xyxy": [
+        248,
+        455,
+        273,
+        480
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 217,
+          "false_positive": 97,
+          "false_negative": 0,
+          "iou": 0.6910828025477707,
+          "precision": 0.6910828025477707,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 217,
+          "false_positive": 97,
+          "false_negative": 0,
+          "iou": 0.6910828025477707,
+          "precision": 0.6910828025477707,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-04",
+      "view": "test_0",
+      "pixel": [
+        285,
+        500
+      ],
+      "expected_object_id": 1,
+      "category": "occlusion_boundary",
+      "reason": "Visible bowl immediately below the seaweed tip.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        273,
+        488,
+        298,
+        513
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-13",
+      "view": "test_0",
+      "pixel": [
+        756,
+        400
+      ],
+      "expected_object_id": 1,
+      "category": "interior_control",
+      "reason": "Broad unoccluded bowl surface.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        744,
+        388,
+        769,
+        413
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-14",
+      "view": "test_0",
+      "pixel": [
+        593,
+        315
+      ],
+      "expected_object_id": 0,
+      "category": "interior_control",
+      "reason": "Food interior excluded from the visible-bowl annotation.",
+      "before_selected": false,
+      "preview_selected": false,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        581,
+        303,
+        606,
+        328
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": null,
+          "precision": null,
+          "recall": null
+        },
+        "preview": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": null,
+          "precision": null,
+          "recall": null
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-05",
+      "view": "test_1",
+      "pixel": [
+        155,
+        380
+      ],
+      "expected_object_id": 1,
+      "category": "occlusion_boundary",
+      "reason": "Thin visible rim beside the seaweed occluder.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        143,
+        368,
+        168,
+        393
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 535,
+          "false_positive": 1,
+          "false_negative": 33,
+          "iou": 0.9402460456942003,
+          "precision": 0.9981343283582089,
+          "recall": 0.9419014084507042
+        },
+        "preview": {
+          "true_positive": 531,
+          "false_positive": 0,
+          "false_negative": 37,
+          "iou": 0.9348591549295775,
+          "precision": 1.0,
+          "recall": 0.9348591549295775
+        },
+        "lost_true_pixels": 4,
+        "removed_false_pixels": 1,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-06",
+      "view": "test_1",
+      "pixel": [
+        180,
+        380
+      ],
+      "expected_object_id": 0,
+      "category": "occlusion_boundary",
+      "reason": "Seaweed next to the thin visible rim.",
+      "before_selected": true,
+      "preview_selected": false,
+      "outcome": "improvement",
+      "patch_box_xyxy": [
+        168,
+        368,
+        193,
+        393
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 256,
+          "false_positive": 67,
+          "false_negative": 0,
+          "iou": 0.7925696594427245,
+          "precision": 0.7925696594427245,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 256,
+          "false_positive": 33,
+          "false_negative": 0,
+          "iou": 0.8858131487889274,
+          "precision": 0.8858131487889274,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 34,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-07",
+      "view": "test_1",
+      "pixel": [
+        873,
+        440
+      ],
+      "expected_object_id": 1,
+      "category": "outer_boundary",
+      "reason": "Right rim near the exterior silhouette.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        861,
+        428,
+        886,
+        453
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-08",
+      "view": "test_1",
+      "pixel": [
+        891,
+        440
+      ],
+      "expected_object_id": 0,
+      "category": "outer_boundary",
+      "reason": "Table just outside the right rim.",
+      "before_selected": false,
+      "preview_selected": false,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        879,
+        428,
+        904,
+        453
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 200,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 200,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-09",
+      "view": "test_2",
+      "pixel": [
+        525,
+        174
+      ],
+      "expected_object_id": 1,
+      "category": "occlusion_boundary",
+      "reason": "Narrow bowl surface at the rear seaweed edge.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        513,
+        162,
+        538,
+        187
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 423,
+          "false_positive": 53,
+          "false_negative": 0,
+          "iou": 0.8886554621848739,
+          "precision": 0.8886554621848739,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 421,
+          "false_positive": 50,
+          "false_negative": 2,
+          "iou": 0.8900634249471459,
+          "precision": 0.8938428874734607,
+          "recall": 0.9952718676122931
+        },
+        "lost_true_pixels": 2,
+        "removed_false_pixels": 3,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-10",
+      "view": "test_2",
+      "pixel": [
+        520,
+        158
+      ],
+      "expected_object_id": 0,
+      "category": "occlusion_boundary",
+      "reason": "Seaweed/background immediately above the rear rim.",
+      "before_selected": false,
+      "preview_selected": false,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        508,
+        146,
+        533,
+        171
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 115,
+          "false_positive": 59,
+          "false_negative": 0,
+          "iou": 0.6609195402298851,
+          "precision": 0.6609195402298851,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 113,
+          "false_positive": 58,
+          "false_negative": 2,
+          "iou": 0.653179190751445,
+          "precision": 0.6608187134502924,
+          "recall": 0.9826086956521739
+        },
+        "lost_true_pixels": 2,
+        "removed_false_pixels": 1,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-11",
+      "view": "test_2",
+      "pixel": [
+        535,
+        555
+      ],
+      "expected_object_id": 1,
+      "category": "outer_boundary",
+      "reason": "Front lower rim above the dark support.",
+      "before_selected": true,
+      "preview_selected": true,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        523,
+        543,
+        548,
+        568
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 625,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "probe-12",
+      "view": "test_2",
+      "pixel": [
+        535,
+        578
+      ],
+      "expected_object_id": 0,
+      "category": "outer_boundary",
+      "reason": "Dark support immediately below the bowl.",
+      "before_selected": false,
+      "preview_selected": false,
+      "outcome": "unchanged_correct",
+      "patch_box_xyxy": [
+        523,
+        566,
+        548,
+        591
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 142,
+          "false_positive": 0,
+          "false_negative": 8,
+          "iou": 0.9466666666666667,
+          "precision": 1.0,
+          "recall": 0.9466666666666667
+        },
+        "preview": {
+          "true_positive": 136,
+          "false_positive": 0,
+          "false_negative": 14,
+          "iou": 0.9066666666666666,
+          "precision": 1.0,
+          "recall": 0.9066666666666666
+        },
+        "lost_true_pixels": 6,
+        "removed_false_pixels": 0,
+        "gained_pixels": 0
+      }
+    }
+  ],
+  "change_audits": [
+    {
+      "id": "test_0-loss",
+      "view": "test_0",
+      "pixel": [
+        677,
+        271
+      ],
+      "expected_object_id": 1,
+      "category": "post_hoc_change_audit",
+      "reason": "Changed pixel with most same-effect pixels in its 25x25 patch.",
+      "before_selected": true,
+      "preview_selected": false,
+      "outcome": "regression",
+      "patch_box_xyxy": [
+        665,
+        259,
+        690,
+        284
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 333,
+          "false_positive": 10,
+          "false_negative": 14,
+          "iou": 0.9327731092436975,
+          "precision": 0.9708454810495627,
+          "recall": 0.9596541786743515
+        },
+        "preview": {
+          "true_positive": 71,
+          "false_positive": 1,
+          "false_negative": 276,
+          "iou": 0.20402298850574713,
+          "precision": 0.9861111111111112,
+          "recall": 0.20461095100864554
+        },
+        "lost_true_pixels": 262,
+        "removed_false_pixels": 9,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "test_0-gain",
+      "view": "test_0",
+      "pixel": [
+        260,
+        318
+      ],
+      "expected_object_id": 0,
+      "category": "post_hoc_change_audit",
+      "reason": "Changed pixel with most same-effect pixels in its 25x25 patch.",
+      "before_selected": true,
+      "preview_selected": false,
+      "outcome": "improvement",
+      "patch_box_xyxy": [
+        248,
+        306,
+        273,
+        331
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 130,
+          "false_positive": 202,
+          "false_negative": 0,
+          "iou": 0.39156626506024095,
+          "precision": 0.39156626506024095,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 130,
+          "false_positive": 115,
+          "false_negative": 0,
+          "iou": 0.5306122448979592,
+          "precision": 0.5306122448979592,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 87,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "test_1-loss",
+      "view": "test_1",
+      "pixel": [
+        721,
+        257
+      ],
+      "expected_object_id": 1,
+      "category": "post_hoc_change_audit",
+      "reason": "Changed pixel with most same-effect pixels in its 25x25 patch.",
+      "before_selected": true,
+      "preview_selected": false,
+      "outcome": "regression",
+      "patch_box_xyxy": [
+        709,
+        245,
+        734,
+        270
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 507,
+          "false_positive": 1,
+          "false_negative": 32,
+          "iou": 0.9388888888888889,
+          "precision": 0.9980314960629921,
+          "recall": 0.9406307977736549
+        },
+        "preview": {
+          "true_positive": 157,
+          "false_positive": 0,
+          "false_negative": 382,
+          "iou": 0.2912801484230056,
+          "precision": 1.0,
+          "recall": 0.2912801484230056
+        },
+        "lost_true_pixels": 350,
+        "removed_false_pixels": 1,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "test_1-gain",
+      "view": "test_1",
+      "pixel": [
+        182,
+        284
+      ],
+      "expected_object_id": 0,
+      "category": "post_hoc_change_audit",
+      "reason": "Changed pixel with most same-effect pixels in its 25x25 patch.",
+      "before_selected": true,
+      "preview_selected": false,
+      "outcome": "improvement",
+      "patch_box_xyxy": [
+        170,
+        272,
+        195,
+        297
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 135,
+          "false_positive": 147,
+          "false_negative": 0,
+          "iou": 0.4787234042553192,
+          "precision": 0.4787234042553192,
+          "recall": 1.0
+        },
+        "preview": {
+          "true_positive": 135,
+          "false_positive": 102,
+          "false_negative": 0,
+          "iou": 0.569620253164557,
+          "precision": 0.569620253164557,
+          "recall": 1.0
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 45,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "test_2-loss",
+      "view": "test_2",
+      "pixel": [
+        682,
+        311
+      ],
+      "expected_object_id": 1,
+      "category": "post_hoc_change_audit",
+      "reason": "Changed pixel with most same-effect pixels in its 25x25 patch.",
+      "before_selected": true,
+      "preview_selected": false,
+      "outcome": "regression",
+      "patch_box_xyxy": [
+        670,
+        299,
+        695,
+        324
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 476,
+          "false_positive": 11,
+          "false_negative": 1,
+          "iou": 0.9754098360655737,
+          "precision": 0.9774127310061602,
+          "recall": 0.9979035639412998
+        },
+        "preview": {
+          "true_positive": 70,
+          "false_positive": 0,
+          "false_negative": 407,
+          "iou": 0.14675052410901468,
+          "precision": 1.0,
+          "recall": 0.14675052410901468
+        },
+        "lost_true_pixels": 406,
+        "removed_false_pixels": 11,
+        "gained_pixels": 0
+      }
+    },
+    {
+      "id": "test_2-gain",
+      "view": "test_2",
+      "pixel": [
+        560,
+        615
+      ],
+      "expected_object_id": 0,
+      "category": "post_hoc_change_audit",
+      "reason": "Changed pixel with most same-effect pixels in its 25x25 patch.",
+      "before_selected": true,
+      "preview_selected": false,
+      "outcome": "improvement",
+      "patch_box_xyxy": [
+        548,
+        603,
+        573,
+        628
+      ],
+      "patch": {
+        "before": {
+          "true_positive": 0,
+          "false_positive": 378,
+          "false_negative": 0,
+          "iou": 0.0,
+          "precision": 0.0,
+          "recall": null
+        },
+        "preview": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "iou": null,
+          "precision": null,
+          "recall": null
+        },
+        "lost_true_pixels": 0,
+        "removed_false_pixels": 378,
+        "gained_pixels": 0
+      }
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "threshold": 96,
+      "summary": {
+        "improvement": 0,
+        "regression": 0,
+        "unchanged_correct": 12,
+        "unchanged_incorrect": 2,
+        "before_correct": 12,
+        "preview_correct": 12
+      },
+      "views": {
+        "test_0": {
+          "whole_view": {
+            "before": {
+              "true_positive": 108951,
+              "false_positive": 8476,
+              "false_negative": 723,
+              "iou": 0.9221413457469319,
+              "precision": 0.9278189854122135,
+              "recall": 0.993407735652935
+            },
+            "preview": {
+              "true_positive": 108679,
+              "false_positive": 7653,
+              "false_negative": 995,
+              "iou": 0.9262914759603501,
+              "precision": 0.9342141457208678,
+              "recall": 0.9909276583328774
+            },
+            "lost_true_pixels": 272,
+            "removed_false_pixels": 823,
+            "gained_pixels": 0
+          },
+          "boundary_band": {
+            "before": {
+              "true_positive": 7480,
+              "false_positive": 4994,
+              "false_negative": 562,
+              "iou": 0.5737956428352256,
+              "precision": 0.599647266313933,
+              "recall": 0.9301168863466799
+            },
+            "preview": {
+              "true_positive": 7355,
+              "false_positive": 4784,
+              "false_negative": 687,
+              "iou": 0.5734445657258693,
+              "precision": 0.605898344179916,
+              "recall": 0.9145734891817956
+            },
+            "lost_true_pixels": 125,
+            "removed_false_pixels": 210,
+            "gained_pixels": 0
+          }
+        },
+        "test_1": {
+          "whole_view": {
+            "before": {
+              "true_positive": 156104,
+              "false_positive": 13113,
+              "false_negative": 284,
+              "iou": 0.9209621182175917,
+              "precision": 0.9225077858607587,
+              "recall": 0.9981840038877663
+            },
+            "preview": {
+              "true_positive": 155674,
+              "false_positive": 11793,
+              "false_negative": 714,
+              "iou": 0.9256336922720164,
+              "precision": 0.9295801560904536,
+              "recall": 0.9954344323093843
+            },
+            "lost_true_pixels": 430,
+            "removed_false_pixels": 1320,
+            "gained_pixels": 0
+          },
+          "boundary_band": {
+            "before": {
+              "true_positive": 9830,
+              "false_positive": 7309,
+              "false_negative": 260,
+              "iou": 0.5649749985631358,
+              "precision": 0.5735457144524184,
+              "recall": 0.9742319127849356
+            },
+            "preview": {
+              "true_positive": 9647,
+              "false_positive": 6854,
+              "false_negative": 443,
+              "iou": 0.5693460812086875,
+              "precision": 0.5846312344706381,
+              "recall": 0.9560951437066403
+            },
+            "lost_true_pixels": 183,
+            "removed_false_pixels": 455,
+            "gained_pixels": 0
+          }
+        },
+        "test_2": {
+          "whole_view": {
+            "before": {
+              "true_positive": 64783,
+              "false_positive": 7035,
+              "false_negative": 519,
+              "iou": 0.8955721138559797,
+              "precision": 0.9020440558077362,
+              "recall": 0.9920523108021194
+            },
+            "preview": {
+              "true_positive": 64264,
+              "false_positive": 4903,
+              "false_negative": 1038,
+              "iou": 0.915376397692472,
+              "precision": 0.9291135946332789,
+              "recall": 0.9841046216042387
+            },
+            "lost_true_pixels": 519,
+            "removed_false_pixels": 2132,
+            "gained_pixels": 0
+          },
+          "boundary_band": {
+            "before": {
+              "true_positive": 6227,
+              "false_positive": 3583,
+              "false_negative": 421,
+              "iou": 0.6086404066073697,
+              "precision": 0.6347604485219164,
+              "recall": 0.9366726835138387
+            },
+            "preview": {
+              "true_positive": 6036,
+              "false_positive": 3255,
+              "false_negative": 612,
+              "iou": 0.609512269009391,
+              "precision": 0.6496609622215047,
+              "recall": 0.907942238267148
+            },
+            "lost_true_pixels": 191,
+            "removed_false_pixels": 328,
+            "gained_pixels": 0
+          }
+        }
+      }
+    },
+    {
+      "threshold": 160,
+      "summary": {
+        "improvement": 0,
+        "regression": 0,
+        "unchanged_correct": 14,
+        "unchanged_incorrect": 0,
+        "before_correct": 14,
+        "preview_correct": 14
+      },
+      "views": {
+        "test_0": {
+          "whole_view": {
+            "before": {
+              "true_positive": 106923,
+              "false_positive": 3292,
+              "false_negative": 2751,
+              "iou": 0.9465060283625162,
+              "precision": 0.970131107381028,
+              "recall": 0.9749165709283878
+            },
+            "preview": {
+              "true_positive": 106487,
+              "false_positive": 3098,
+              "false_negative": 3187,
+              "iou": 0.944268080729259,
+              "precision": 0.9717297075329653,
+              "recall": 0.9709411528712366
+            },
+            "lost_true_pixels": 436,
+            "removed_false_pixels": 194,
+            "gained_pixels": 0
+          },
+          "boundary_band": {
+            "before": {
+              "true_positive": 6179,
+              "false_positive": 2294,
+              "false_negative": 1863,
+              "iou": 0.59781346749226,
+              "precision": 0.7292576419213974,
+              "recall": 0.7683412086545636
+            },
+            "preview": {
+              "true_positive": 6022,
+              "false_positive": 2183,
+              "false_negative": 2020,
+              "iou": 0.5889486552567237,
+              "precision": 0.7339427178549665,
+              "recall": 0.7488187018154688
+            },
+            "lost_true_pixels": 157,
+            "removed_false_pixels": 111,
+            "gained_pixels": 0
+          }
+        },
+        "test_1": {
+          "whole_view": {
+            "before": {
+              "true_positive": 153091,
+              "false_positive": 5099,
+              "false_negative": 3297,
+              "iou": 0.9480081988023804,
+              "precision": 0.9677666097730577,
+              "recall": 0.9789178197815689
+            },
+            "preview": {
+              "true_positive": 152319,
+              "false_positive": 4913,
+              "false_negative": 4069,
+              "iou": 0.9443152863280451,
+              "precision": 0.9687531800142465,
+              "recall": 0.9739813796454971
+            },
+            "lost_true_pixels": 772,
+            "removed_false_pixels": 186,
+            "gained_pixels": 0
+          },
+          "boundary_band": {
+            "before": {
+              "true_positive": 7832,
+              "false_positive": 3332,
+              "false_negative": 2258,
+              "iou": 0.5835195946952764,
+              "precision": 0.7015406664278037,
+              "recall": 0.7762140733399405
+            },
+            "preview": {
+              "true_positive": 7558,
+              "false_positive": 3179,
+              "false_negative": 2532,
+              "iou": 0.5695983118546989,
+              "precision": 0.7039210207693024,
+              "recall": 0.7490584737363727
+            },
+            "lost_true_pixels": 274,
+            "removed_false_pixels": 153,
+            "gained_pixels": 0
+          }
+        },
+        "test_2": {
+          "whole_view": {
+            "before": {
+              "true_positive": 61712,
+              "false_positive": 2196,
+              "false_negative": 3590,
+              "iou": 0.9142789415982696,
+              "precision": 0.965638104775615,
+              "recall": 0.9450246546813268
+            },
+            "preview": {
+              "true_positive": 60776,
+              "false_positive": 1801,
+              "false_negative": 4526,
+              "iou": 0.9057121142124793,
+              "precision": 0.971219457628202,
+              "recall": 0.930691249885149
+            },
+            "lost_true_pixels": 936,
+            "removed_false_pixels": 395,
+            "gained_pixels": 0
+          },
+          "boundary_band": {
+            "before": {
+              "true_positive": 4729,
+              "false_positive": 1336,
+              "false_negative": 1919,
+              "iou": 0.5923096192384769,
+              "precision": 0.779719703215169,
+              "recall": 0.7113417569193743
+            },
+            "preview": {
+              "true_positive": 4504,
+              "false_positive": 1271,
+              "false_negative": 2144,
+              "iou": 0.5687586816517237,
+              "precision": 0.7799134199134199,
+              "recall": 0.677496991576414
+            },
+            "lost_true_pixels": 225,
+            "removed_false_pixels": 65,
+            "gained_pixels": 0
+          }
+        }
+      }
+    }
+  ],
+  "evaluation_and_visualization_seconds": 2.419
+}

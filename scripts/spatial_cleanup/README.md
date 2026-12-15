@@ -67,3 +67,21 @@ unchanged inputs. Install pytest, then run:
 ```bash
 python -m pytest -o addopts= scripts/spatial_cleanup/test_analyze.py
 ```
+
+## Difficult-case evaluation
+
+[Week 3](../../experiments/2026/week03-cleanup-evaluation-ramen/README.md) evaluates
+fixed boundary/occlusion probes, boundary bands and explanatory change crops using
+the existing renders. It recommends keeping cleanup default-off and report-only.
+
+```bash
+python scripts/spatial_cleanup/evaluate_cases.py \
+  --cases experiments/2026/week03-cleanup-evaluation-ramen/cases.json \
+  --before "$WEEK1" --preview "$RUN" --annotations "$DATASET/test_mask" \
+  --output "$OUTPUT"
+python -m pytest -o addopts= scripts/spatial_cleanup
+```
+
+The output contains numeric metrics, annotated views and before/after crop sheets.
+Fixed probes and post-hoc examples are reported separately. These measurements
+describe rendered selection membership; they do not simulate browser ID picking.
